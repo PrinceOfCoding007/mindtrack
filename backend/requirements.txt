@@ -1,0 +1,39 @@
+# MindTrack Backend Dependencies
+# Local-first emotional wellness AI companion
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Settings Management
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# AI/ML - Local Models
+transformers==4.37.0
+torch==2.2.0
+openai-whisper==20231117
+
+# Text-to-Speech (Local)
+pyttsx3==2.90
+
+# Language Detection
+langdetect==1.0.9
+
+# HTTP Client for Ollama
+requests==2.31.0
+
+# Groq API (Alternative to Ollama)
+groq==0.4.1
+
+# Utilities
+python-dotenv==1.0.0
